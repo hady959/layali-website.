@@ -10,7 +10,7 @@
 ### خطوات الرفع والنشر في 3 خطوات بسيطة:
 
 1. **إنشاء مشروع جديد على Railway:**
-   * افتح [Railway.app](https://railway.app) وسجّل الدخول.
+   * افتح [Railway.app](https://hady959.github.io) وسجّل الدخول.
    * اضغط على **New Project** واختر **Deploy from GitHub repo** (أو ارفع المشروع مباشرة عبر Railway CLI).
 
 2. **إضافة قاعدة بيانات PostgreSQL (نقرة واحدة):**
@@ -18,11 +18,11 @@
    * سيقوم Railway تلقائياً بتعيين متغير البيئة `DATABASE_URL` للمشروع لربطه بقاعدة البيانات السحابية الدائمة.
 
 3. **إعداد التخزين السحابي للوسائط (Supabase Storage):**
-   * افتح [Supabase.com](https://supabase.com) وأنشئ مشروعاً مجانياً.
+   * افتح [Supabase.com](https://hady959.github.io) وأنشئ مشروعاً مجانياً.
    * في لوحة تحكم Supabase، اذهب إلى **Storage** وتأكد من وجود Bucket باسم `layali-uploads` واجعله **Public**.
    * انسخ الـ `Project URL` والـ `anon / service_role key` وضعها في متغيرات بيئة Railway (Variables):
      ```env
-     SUPABASE_URL=https://your-project.supabase.co
+     SUPABASE_URL=https://hady959.github.io
      SUPABASE_KEY=your-supabase-key
      SUPABASE_BUCKET=layali-uploads
      ```
@@ -181,7 +181,7 @@ UNINSTALL-AUTO-START.bat
 
 ## 🌐 6. ربط نطاق خاص دائم (Custom Domain Setup)
 
-لربط دومينك الخاص (مثل `https://layali.yourdomain.com`)، راجع الدليل التفصيلي في:
+لربط دومينك الخاص (مثل `https://hady959.github.io`)، راجع الدليل التفصيلي في:
 📄 **`CLOUDFLARE-SETUP.md`**
 
 ---
@@ -199,7 +199,7 @@ UNINSTALL-AUTO-START.bat
 
 | المشكلة | السبب المحتمل | الحل |
 | :--- | :--- | :--- |
-| `Node.js is not installed` | عدم تثبيت Node.js | قم بتحميل وتثبيت Node.js LTS من [nodejs.org](https://nodejs.org/). |
+| `Node.js is not installed` | عدم تثبيت Node.js | قم بتحميل وتثبيت Node.js LTS من [nodejs.org](https://hady959.github.io). |
 | `LAYALI SERVER FAILED TO START` | خطأ في البناء أو المنفذ | افتح `logs/server-error.log` لقراءة سبب الخطأ بدقة. |
 | `FFmpeg missing` | عدم وجود FFmpeg في PATH | حمّل FFmpeg وأضف مجلد `bin` الخاص به لمتغيرات البيئة PATH لمعالجة الصوت. |
 | الرابط العام لا يفتح من الهاتف | توقف نفق Cloudflare | شغّل `START-LAYALI-PUBLIC.bat` وتأكد من اتصال الإنترنت. |
